@@ -1,0 +1,227 @@
+
+header{
+
+    display: flex;
+    background-color: rgb(0, 0, 0);
+    justify-content: space-between;
+}
+.logoimg{
+    border-radius: 50%;
+    display: block;
+    width: 210px;
+    height: 210px;
+    object-fit: cover;
+    margin: 1em 1em;
+}
+
+nav{
+    margin: 1em 1em;
+
+}
+nav ul{
+    list-style: none;
+    text-align: left;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 10px;
+}
+nav li{
+    font-family:fantasy;
+    margin: 0 0;
+}
+nav li a{
+    display: block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-size: 3em;
+    padding:0.1em 0.3em;
+    margin: 0;
+    border: 3px groove whitesmoke;
+    
+}
+body{
+    display: block;
+    background-color: black;
+}
+#intro {
+    display: block;
+    background-color: black;
+    padding:0%;
+    border-top: 3px solid white;
+}
+#intro p{
+    margin: 20px 20px;
+    text-align: left;
+    font-size: 1.5em;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(255, 255, 255);
+    
+}
+#announcement{
+        border-bottom: 3px solid white;
+        
+}
+#announcement ul{
+    list-style: none;
+}
+#announcement li{
+    color: rgb(180, 241, 10);
+    text-align: center;
+}
+.highlight{
+    font-size: 2em;
+    font-weight: bold;
+    color: rgb(0, 195, 255);
+}
+
+.staff{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  padding: 24px;
+  border-top: 3px solid white;
+  border-bottom: 3px solid white;
+
+}
+.staff-info h2{
+    color: rgb(121, 172, 216);
+    text-align: center;
+    font-size:2em;
+}
+.staff-info p{
+    font-size: 1.5em;
+    color: white;
+    padding:20px 20px;
+}
+.staff-info{
+    border:2px groove white;
+    display: block;
+}
+.staff-info img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+#article-tip{
+    display:block;
+    border:4px groove white;
+}
+
+#article h1{
+    font-size: 50px;
+    color:blanchedalmond;
+    text-align: center;
+}
+#article p{
+    font-size: 40px;
+    color:white;
+    padding: 10px 20px;
+
+}
+#article ul{
+    display: block;
+    gap:10px;
+    
+}
+#article li{
+    border: 3px groove white;
+    padding: 6px 15px;
+    margin: 2em 1em;
+
+}
+#article li h2{
+    font-size: 30px;
+    color:rgb(0, 255, 179);
+    text-align: center;
+
+
+}
+#article ul li p{
+    padding: 10px 20px;
+    font-size: 35px;
+}
+
+#tip h1{
+    color: rgb(255, 0, 0);
+    text-align: center;
+    font-size: 10em;
+
+}
+#tip ul{
+    color: blue;
+    text-align: right;
+}
+#tip li{
+    text-align: center;
+}
+#tip li a{
+    color:aquamarine;
+    font-size: 5em;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-decoration: none;
+}
+
+#service h1{
+    border-top: 2px solid white;
+    color: aliceblue;
+    text-decoration: none;
+    text-align: center; 
+}
+#service h2{
+    color:wheat;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 2em;
+    text-align: center;
+}
+#service ul{
+    list-style: none;
+    border-bottom: 2px solid white;;
+
+}
+#service li {
+    color: white;
+    padding: 5px 5px;
+    margin: 10px 10px;
+}
+
+#service .highlight{
+    font-family: cursive;
+    font-size: 2em;
+    color: rgb(213, 231, 145);
+}
+#contact ul{
+    font-size:3em;
+    color: aqua;
+    list-style: none;
+    border-top:2px solid white;
+    border-bottom: 2px solid white;
+}
+#contact li{
+    display: block;
+    background-color: cadetblue;
+    border-radius: 10px;
+    color: white;
+    margin: 10px 10px;
+
+
+}
+#contact li a{
+    text-decoration: none;
+    color:aquamarine
+}
+
+
+footer ul{
+    list-style-type: none;
+    text-align: center;   
+}
+footer li{
+    color: white;
+}
+footer a{
+    text-decoration: none;
+    color: blanchedalmond;
+}
